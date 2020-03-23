@@ -11,5 +11,5 @@ if(true){
 ```
 
 
-[x] checked
-[ ] not
+ - [x] checked
+ - [ ] not
